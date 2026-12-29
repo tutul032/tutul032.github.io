@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dr. Rezaul Tutul</title>
+<meta name="claude:search" content="A personal portfolio website for an embedded systems, IoT and data and AI engineer. Visitors read a profile, a detailed career timeline, project cards with GitHub links, a full publication list, and a CV download section. It has a deep blue sidebar with a portrait and white content panels, similar to a Material-style online CV or resume site.">
+<meta name="description" content="Dr. Rezaul Tutul – Embedded Systems, IoT and Data & AI Engineer in Essen, Germany.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f7,#070f26);--panel:light-dark(#fff,#0f1c3d);--ink:light-dark(#14203d,#e6ebf7);--mute:light-dark(#56607a,#a3aec8);--blue:#0b1f4b;--acc:#e0115f;--line:light-dark(#dde3ee,#22325c);--chip:light-dark(#eef2fa,#16264d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:22px}
+h3{font-size:18px;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips span{background:var(--chip);border-radius:20px;padding:3px 11px;font-size:13px;font-weight:500}
+.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav b{font-family:"Red Hat Display";font-size:18px;margin-right:auto;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:500;font-size:15px;white-space:nowrap}
+nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
+nav .links a.cvb{background:var(--acc)}
+@media(max-width:760px){nav b{display:none}nav .wrap{padding:0 8px}}
+</style>
+<nav><div class="wrap"><b>Rezaul Tutul</b><div class="links">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#teaching">Teaching</a><a href="#publications">Publications</a><a href="#contact">Contact</a><a class="cvb" href="#cv">CV</a>
+</div></div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,60px);font-weight:800;line-height:1.02}
+.hero .role{font-size:clamp(18px,2.2vw,22px);margin:14px 0 18px;color:#c9d4ef}
+.hero p{max-width:62ch;color:#e3e8f5;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid #ffffff55;color:#fff}
+.btn.p{background:var(--acc);border-color:var(--acc)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.photo{position:relative;justify-self:center;width:min(360px,80vw)}
+.photo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #ffffff22;display:block}
+.photo .cap{margin-top:16px;text-align:center;font-size:15px;color:#c9d4ef}
+.photo .cap b{display:block;color:#fff;font:700 17px "Red Hat Display"}
+.ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-40px;position:relative}
+.stats div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 8px 24px #0b1f4b14}
+.stats strong{display:block;font:800 clamp(28px,4vw,40px)/1 "Red Hat Display";color:var(--acc)}
+.stats span{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.photo{grid-row:1;width:220px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero" id="about"><div class="wrap">
+<div>
+<h1>Dr. Rezaul Tutul</h1>
+<div class="role">Engineer, researcher and lecturer · Embedded Systems · IoT · Data and AI</div>
+<p>I design and deliver systems from the sensor to the dashboard: microcontroller firmware and embedded Linux, IoT data pipelines, lakehouse data platforms and GenAI assistants. My work spans industrial retrofit kits for elevators and conveyors, machine-vision passenger counting for Deutsche Bahn, robot condition monitoring, and real-time sound perception validated in live classrooms. I hold a doctorate in Computer Science from Humboldt-Universität zu Berlin (magna cum laude) and have taught engineering and machine learning courses at two universities of applied sciences.</p>
+<div class="btns">
+<a class="btn p" href="#projects">View projects</a>
+<a class="btn" href="#cv"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></svg>Download CV</a>
+<a class="btn" href="https://github.com/tutul032"><svg class="ico" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-12-4 14"/></svg>GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/md-rezaul-kabir-tutul-00631346"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
+<a class="btn" href="https://scholar.google.com/citations?user=ltl_pEkAAAAJ&amp;hl=en"><svg class="ico" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></svg>Scholar</a>
+</div>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Portrait of Dr. Rezaul Tutul"><div class="cap"><b>Dr. rer. nat. · Humboldt-Universität zu Berlin</b>Open to engineering, postdoctoral and faculty positions</div></div>
+</div></header>
+<div class="wrap"><div class="stats">
+<div><strong>6+</strong><span>years in embedded, IoT, ML and data engineering</span></div>
+<div><strong>16</strong><span>publications, 11 as first author</span></div>
+<div><strong>2</strong><span>best paper awards (MIDI 2023, CSEDU 2025)</span></div>
+<div><strong>4</strong><span>open-source engineering projects on GitHub</span></div>
+</div></div>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.skills .panel{border-top:4px solid var(--blue)}
+.skills .panel:nth-child(3n+2){border-top-color:var(--acc)}
+@media(max-width:900px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.skills{grid-template-columns:1fr}}
+</style>
+<section id="skills"><div class="wrap">
+<h2>What I work with</h2>
+<div class="skills" id="skillGrid"></div>
+</div></section>
+
+<style>
+.tl{position:relative;padding-left:28px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.job{position:relative;margin-bottom:18px}
+.job::before{content:"";position:absolute;left:-26px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--panel);border:3px solid var(--acc)}
+.job .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.job .when{font-weight:600;color:var(--acc);font-size:14px;white-space:nowrap}
+.job .org{color:var(--mute);margin:4px 0 8px;font-weight:500}
+.job ul{margin:0;padding-left:18px}.job li{margin:4px 0}
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.edu{grid-template-columns:1fr}}
+h2 .sub{display:block;font:500 16px "Red Hat Text";color:var(--mute);margin-top:8px}
+</style>
+<section id="experience"><div class="wrap">
+<h2>Experience<span class="sub">Detailed CV: work, education, teaching and awards</span></h2>
+<div class="tl" id="jobs"></div>
+<h2 style="margin-top:44px">Education</h2>
+<div class="edu" id="edu"></div>
+<div class="edu" style="margin-top:16px">
+<div class="panel" style="grid-column:span 2"><h3>Research profile</h3><p class="mute" style="margin:8px 0 0">Embedded and edge AI for sensing systems; IoT data pipelines for condition monitoring and predictive maintenance; audio, vibration and multimodal signal processing; embedded computer vision; lakehouse data engineering; LLM, RAG and agentic systems with automated evaluation; and human–robot interaction in education. Peer reviewer for Acta Informatica Pragensia, IEEE ICECET, AIED, CSEDU and ACDSA. Member of the IEEE Robotics and Automation Society and VDI.</p></div>
+<div class="panel"><h3>Awards</h3><div id="awards" class="mute" style="margin-top:8px;font-size:15px"></div></div>
+</div>
+</div></section>
+
+<style>
+#projects{background:var(--blue);color:#fff}
+#projects h2 .sub{color:#c9d4ef}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters button{font:600 15px "Red Hat Text";min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #ffffff55;background:none;color:#fff;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--acc);border-color:var(--acc)}
+.filters button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);color:var(--ink);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{display:block;width:100%;height:120px}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card .kind{font-size:13px;font-weight:600;color:var(--acc)}
+.card h3{margin:4px 0 8px}
+.card p{margin:0 0 6px;font-size:15px;color:var(--mute)}
+.card .go{margin-top:auto;padding-top:12px;font-weight:600}
+.card .go a{color:var(--acc)}
+@media(max-width:960px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Projects<span class="sub">From firmware to cloud: each card links to code where it is public</span></h2>
+<div class="filters" id="filters"></div>
+<div class="pgrid" id="pgrid"></div>
+</div></section>
+
+<style>
+.tintro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;margin-bottom:20px}
+.tfig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tfig div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.tfig strong{display:block;font:800 32px/1 "Red Hat Display";color:var(--acc)}
+.tfig span{font-size:14px;color:var(--mute)}
+.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.course .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:6px 0 10px}
+.course .meta b{color:var(--acc)}
+.course p{margin:0 0 8px;font-size:15px}
+.course dl{margin:0;font-size:15px}.course dt{font-weight:600;margin-top:8px}.course dd{margin:2px 0 0;color:var(--mute)}
+.tmore{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.tmore p{margin:8px 0 0;font-size:15px;color:var(--mute)}
+@media(max-width:900px){.tintro,.courses,.tmore{grid-template-columns:1fr}}
+</style>
+<section id="teaching"><div class="wrap">
+<h2>Teaching and supervision<span class="sub">University teaching in machine learning, programming, embedded systems and project management</span></h2>
+<div class="tintro">
+<div class="panel"><h3>Teaching profile</h3><p class="mute" style="margin:8px 0 0">From 2022 to 2025 I was the instructor of record at Berliner Hochschule für Technik (BHT) for courses in the Master's and Bachelor's programmes, responsible for course design, lectures, laboratory sessions, assignments and examinations. Earlier, at Technische Hochschule Wildau, I supported the embedded systems laboratory. My teaching connects theory with working systems: students build, measure and evaluate real pipelines, firmware and models, and I bring industrial cases from my engineering projects into the classroom. I also use robots from my research as teaching tools, an approach evaluated in several of my publications. I can teach in English and German.</p></div>
+<div class="tfig">
+<div><strong>4</strong><span>courses taught at two universities</span></div>
+<div><strong>7</strong><span>course runs from 2020 to 2025</span></div>
+<div><strong>24</strong><span>weekly semester hours (SWS) taught at BHT</span></div>
+<div><strong>196</strong><span>participants in classroom studies with robots</span></div>
+</div>
+</div>
+<div class="courses" id="courses"></div>
+<div class="tmore">
+<div class="panel"><h3>Thesis supervision</h3><p>Co-supervisor of an M.Sc. thesis at BHT Berlin (2025) on deep learning for sound-order detection in human–robot interaction, with real-time models evaluated on robot hardware.</p></div>
+<div class="panel"><h3>Teaching methods</h3><p>Hands-on labs in Google Colab and on microcontroller hardware, project-based learning, industry case studies from my own projects, and robot-supported quiz sessions with sound-based responses from my research.</p></div>
+<div class="panel"><h3>Courses I can offer</h3><p>Embedded systems and RTOS, IoT and industrial communication, signal processing, machine learning and deep learning, data engineering and cloud platforms, generative AI and LLM applications, programming in C/C++ and Python, and project management.</p></div>
+</div>
+</div></section>
+
+<style>
+.pubhead{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:12px}
+.pubsearch{font:16px "Red Hat Text";min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);width:min(320px,100%)}
+.pubsearch:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+.pubs h3{margin:26px 0 10px;color:var(--mute);font-size:16px}
+.pub{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pub .yr{font:800 20px "Red Hat Display";color:var(--acc)}
+.pub .t{font-weight:600}
+.pub .v{color:var(--mute);font-size:15px}
+.pub .lk{font-size:14px;margin-top:4px;display:flex;gap:14px;flex-wrap:wrap}
+.pub .lk a{color:var(--acc);font-weight:600}
+.badge{display:inline-block;font-size:12px;font-weight:600;background:var(--acc);color:#fff;border-radius:10px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+</style>
+<section id="publications"><div class="wrap">
+<div class="pubhead"><h2 style="margin:0">Publications</h2><input class="pubsearch" id="q" type="search" placeholder="Search titles, venues, years" aria-label="Search publications"></div>
+<p class="mute" style="margin:0">Sixteen publications on sound classification, signal processing and human–robot interaction. 88 citations, h-index 6 (Google Scholar, November 2026). <a href="https://scholar.google.com/citations?user=ltl_pEkAAAAJ&amp;hl=en">Google Scholar profile</a></p>
+<div class="pubs" id="pubs"></div>
+</div></section>
+
+<style>
+.cvbox{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:14px;padding:28px}
+.cvbox .btns .btn{color:var(--ink);border-color:var(--line)}.cvbox .btns .btn.p{color:#fff}
+.cvbox ul{margin:0;padding-left:18px;color:var(--mute)}
+@media(max-width:760px){.cvbox{grid-template-columns:1fr}}
+</style>
+<section id="cv"><div class="wrap">
+<h2>Download CV</h2>
+<div class="cvbox">
+<div><p style="margin-top:0">A two-page PDF covering engineering experience, projects, skills and selected publications. German (Lebenslauf) and full academic versions with teaching statement and complete publication list are available on request.</p>
+<div class="btns"><a class="btn p" href="Rezaul_Tutul_CV.pdf">Download CV (PDF, English)</a><a class="btn" href="#contact">Ask for German version</a></div></div>
+<ul><li>Embedded: C/C++, Zephyr RTOS, Yocto, STM32, ESP32</li><li>IoT: MQTT, Modbus, ThingsBoard, Raspberry Pi</li><li>Data and AI: Databricks, PySpark, Azure, LangGraph, RAG</li><li>Languages: English C1, German B2, Bengali native</li></ul>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--blue);color:#fff}
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:8px}
+.cgrid a,.cgrid div{display:block;background:#ffffff12;border:1px solid #ffffff26;border-radius:14px;padding:18px;text-decoration:none}
+.cgrid a:hover,.cgrid a:focus-visible{background:#ffffff22;outline:none}
+.cgrid small{display:block;color:#c9d4ef;font-size:13px}
+.cgrid b{overflow-wrap:anywhere}
+footer{background:#06132f;color:#9fb0d6;text-align:center;padding:20px;font-size:14px}
+@media(max-width:900px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p style="max-width:62ch;color:#e3e8f5;margin:0 0 16px">I welcome enquiries about engineering positions in embedded systems, IoT, data engineering and applied AI, as well as postdoctoral, lecturing and faculty positions and research collaborations, in Germany and across Europe. German citizen, driving licence class B, based in Essen.</p>
+<div class="cgrid">
+<a href="mailto:rtutul07@gmail.com"><svg class="ico" style="width:24px;height:24px;margin-bottom:8px" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><small>Email</small><b>rtutul07@gmail.com</b></a>
+<a href="https://www.linkedin.com/in/md-rezaul-kabir-tutul-00631346"><svg class="ico" style="width:24px;height:24px;margin-bottom:8px" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><small>LinkedIn</small><b>Md Rezaul Kabir Tutul</b></a>
+<a href="https://github.com/tutul032"><svg class="ico" style="width:24px;height:24px;margin-bottom:8px" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-12-4 14"/></svg><small>GitHub</small><b>github.com/tutul032</b></a>
+<a href="https://scholar.google.com/citations?user=ltl_pEkAAAAJ&amp;hl=en"><svg class="ico" style="width:24px;height:24px;margin-bottom:8px" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></svg><small>Google Scholar</small><b>88 citations · h-index 6</b></a>
+</div>
+</div></section>
+<footer>© 2026 Dr. Md Rezaul Kabir Tutul · Essen, Germany</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const skills=[
+['Embedded and firmware',['C','C++17','Zephyr RTOS','FreeRTOS','Yocto / kas','STM32','ESP32','Raspberry Pi','Google Coral']],
+['IoT and protocols',['MQTT','Modbus RTU','RS-485','I2C','UART','ThingsBoard','Node-RED','Mosquitto']],
+['Signal processing and ML',['CMSIS-DSP','FFT','Vibration (ISO 10816)','Sound event detection','PyTorch','scikit-learn','OpenCV','YOLO']],
+['Data engineering',['Python','SQL','PySpark','Delta Lake','Lakeflow','Auto Loader','Unity Catalog','MLflow']],
+['Cloud, GenAI and DevOps',['Azure OpenAI','Azure AI Search','LangGraph','LangChain','RAG','Text-to-SQL','Terraform','GitHub Actions','Docker']],
+['Automation and robotics',['Siemens S7-1200','TIA Portal','WinCC','Pepper','NAO','Furhat','Android (Kotlin)','GoogleTest','pytest']]
+];
+$('skillGrid').innerHTML=skills.map(([h,l])=>`<div class="panel"><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const jobs=[
+['Independent Embedded and Data Engineer','Essen, Germany','Jan 2026 – present',[
+'Vibration condition-monitoring node on Zephyr RTOS (STM32U585): multithreaded C firmware without heap allocation; CMSIS-DSP features (FFT band energies, velocity RMS per ISO 10816, kurtosis) classify machine health; MQTT telemetry and RPC to ThingsBoard; fault-scenario tests on native_sim.',
+'Thermal hotspot gateway on Yocto Linux (Raspberry Pi, MLX90640): custom layer and image with SBOM and CVE checks; C++17 detection service under systemd; offline-tolerant MQTT bridge buffering up to 24 h of telemetry.',
+'Energy-market lakehouse on Databricks and Azure: medallion pipelines with Auto Loader and Lakeflow, dev/staging/prod in Unity Catalog, CI/CD with Asset Bundles and GitHub Actions, Terraform; day-ahead load forecast with 2.37 % MAPE.',
+'Bilingual GenAI copilot for EU regulation: article-level citations across 12 EU legal texts (recall@10 = 0.91), LangGraph agent with Text-to-SQL, evaluation gates in CI, p95 latency 6.1 s on Azure.'],
+['C/C++','Zephyr','Yocto','Databricks','Azure','LangGraph']],
+['Research Associate and Doctoral Researcher','Communication Lab, Berliner Hochschule für Technik','Jan 2022 – Dec 2025',[
+'Real-time single-channel sound classification and millisecond-level event-order detection on the Pepper robot; compared cross-correlation and template adaptation with Random Forest and CRNN models under real classroom noise.',
+'Condition-monitoring app for Pepper streaming motor current and temperature, position tracking error, battery and charging data, 3-axis vibration and microphone data to Databricks; predictive-maintenance analysis with 7/15/30-day lag features and a Genie agent for natural-language queries.',
+'RAG and LangChain learning assistant on Databricks; LLM integration (speech-to-text, LLM, text-to-speech) into Pepper, NAO and Furhat with Windows and Android clients.',
+'Validated in live classroom sessions with 196 participants; 15+ peer-reviewed papers and 2 best paper awards; taught Machine Learning and C.'],
+['Python','Signal processing','Databricks','LangChain','Android']],
+['Software Developer','Rhein International, Duisburg','Jan 2021 – Apr 2021',[
+'Developed the company website and a prototype flight search and recommendation system for the travel business.'],['Web','Python']],
+['Research Associate and Project Engineer','iC3@Smart Production, Technische Hochschule Wildau','Jun 2019 – Dec 2020',[
+'ZIM-funded R&D cooperation with Grädler Fördertechnik GmbH: wrote the system specification for a retrofit kit for need-based maintenance of conveyor and elevator systems.',
+'Developed ESP32 retrofit kits with temperature, vibration, counter, distance and level sensors and installed them in elevator systems; built an ESP32 smart motor sensor with local fault notification.',
+'Sensor data via MQTT to a local Raspberry Pi broker and on into a medallion pipeline on Databricks; predictive-maintenance dashboard and comparison of time-series forecasting models.',
+'Control logic in Siemens TIA Portal and a cloud architecture for running PLC logic in the cloud.'],
+['ESP32','MQTT','Raspberry Pi','TIA Portal','Databricks']],
+['R&D Machine Vision Engineer','ViSenSys GmbH, Dortmund','Apr 2018 – May 2019',[
+'Real-time people-counting system for Deutsche Bahn at Dortmund main station with a custom tiny-YOLO model accelerated with Google Coral; occupancy data supported decisions on longer trains, overcrowding and safety.',
+'Master\u2019s thesis: machine vision-based detection and size measurement of objects on a conveyor belt.'],['YOLO','OpenCV','Google Coral']],
+['Service Engineer, Medical Equipment','Mashruba Medical Technologies, Dhaka','May 2012 – Sep 2013',[
+'Installed, calibrated and repaired medical imaging equipment, including board-level repair of mobile X-ray C-arm systems.'],['Electronics','Field service']]
+];
+$('jobs').innerHTML=jobs.map(([t,o,w,b,c])=>`<div class="job panel"><div class="top"><h3>${esc(t)}</h3><span class="when">${esc(w)}</span></div><div class="org">${esc(o)}</div><ul>${b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="chips">${c.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const edu=[
+['Dr. rer. nat. in Computer Science','Humboldt-Universität zu Berlin · 2026','Magna cum laude. Dissertation: Sound Classification for Non-Verbal Human–Robot Interaction. Advisors: Prof. Dr. Niels Pinkwart, Prof. Dr. Ilona Buchem.'],
+['M.Sc. Automation and Robotics','TU Dortmund · 2018','DAAD scholarship. Thesis on machine-vision detection and measurement of objects on a conveyor belt.'],
+['B.Sc. Electrical and Electronic Engineering','East West University, Dhaka · 2012','Medha Lalon scholarship.']
+];
+$('edu').innerHTML=edu.map(([a,b,c])=>`<div class="panel"><svg class="ico" style="width:30px;height:30px;color:var(--acc);margin-bottom:8px" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg><h3>${esc(a)}</h3><div class="when" style="color:var(--acc);font-weight:600;font-size:14px;margin:4px 0 6px">${esc(b)}</div><p class="mute" style="margin:0;font-size:15px">${esc(c)}</p></div>`).join('');
+
+const courses=[
+['Machine Learning','M.Sc.','Berliner Hochschule für Technik','Summer 2023, 2024, 2025','Instructor of record','Foundations of machine learning in Python with scikit-learn: data preparation, labelling, normalisation, feature engineering, cross-validation, model evaluation, over- and underfitting, and pipeline construction.','Supervised learning (k-NN, SVM, Naïve Bayes, decision trees, ensembles, basic neural networks); unsupervised learning (PCA, LLE, t-SNE, NMF, K-Means, DBSCAN, hierarchical clustering, Gaussian mixtures) and anomaly detection.','Hands-on laboratory sessions in Google Colab and project-based learning.'],
+['Programming in C','B.Sc.','Berliner Hochschule für Technik','Winter 2023, 2024','Instructor of record','Fundamentals of C programming for engineering students: program structure, variables and expressions, control flow, arrays, functions, structures, pointers and memory management.','Programming foundations used later in embedded and systems programming.','Supervised laboratory sessions and programming projects.'],
+['Project Management','B.Sc.','Berliner Hochschule für Technik','Summer 2023','Instructor of record','Project lifecycle and planning; Waterfall, Agile, Scrum and Kanban; tools such as Asana, Trello and Monday.com.','Design thinking and user-centred design: personas, empathy maps, scenario-based design and the stages Empathise, Define, Ideate, Prototype and Test.','Lectures and practical exercises on the methods and tools above.'],
+['Microcontrollers and Embedded Systems','B.Sc.','Technische Hochschule Wildau','Summer 2020','Laboratory teaching assistant','Embedded programming on Arduino and microcontroller platforms, sensor integration and data acquisition, and UML modelling of software and systems.','Industrial communication with MQTT, I2C and RS-485; IoT prototypes, embedded control systems and networked sensor systems.','Intensive hands-on laboratory sessions in which students build and test working prototypes.']
+];
+$('courses').innerHTML=courses.map(([t,l,i,s,r,a,b,c])=>`<div class="panel course"><h3>${esc(t)} (${esc(l)})</h3><div class="meta"><b>${esc(s)}</b><span>${esc(i)}</span><span>${esc(r)}</span></div><p>${esc(a)}</p><dl><dt>Topics</dt><dd>${esc(b)}</dd><dt>Format</dt><dd>${esc(c)}</dd></dl></div>`).join('');
+
+const awards=[['2025','Best Student Paper, CSEDU'],['2024','University Day Award, BHT Berlin'],['2023','Best Paper, MIDI'],['2018','DAAD Scholarship, TU Dortmund'],['2010','Medha Lalon Scholarship']];
+$('awards').innerHTML=awards.map(([y,a])=>`<div><b style="color:var(--acc)">${y}</b> ${esc(a)}</div>`).join('');
+
+/* project art: simple inline SVG scenes per kind */
+const art={
+emb:`<rect width="400" height="120" fill="#0b1f4b"/><rect x="150" y="22" width="100" height="76" rx="8" fill="#16306e" stroke="#e0115f" stroke-width="3"/><rect x="178" y="44" width="44" height="32" rx="3" fill="#e0115f"/>${[0,1,2,3,4].map(i=>`<line x1="${162+i*19}" y1="22" x2="${162+i*19}" y2="8" stroke="#c9d4ef" stroke-width="3"/><line x1="${162+i*19}" y1="98" x2="${162+i*19}" y2="112" stroke="#c9d4ef" stroke-width="3"/>`).join('')}<path d="M20 60 q15 -30 30 0 t30 0 t30 0" fill="none" stroke="#c9d4ef" stroke-width="3"/><path d="M290 60 h30 l10 -20 l12 40 l10 -20 h30" fill="none" stroke="#e0115f" stroke-width="3"/>`,
+iot:`<rect width="400" height="120" fill="#0b1f4b"/>${[[70,60],[200,40],[330,60],[140,95],[260,95]].map(([x,y])=>`<line x1="200" y1="60" x2="${x}" y2="${y}" stroke="#c9d4ef" stroke-width="2" stroke-dasharray="4 4"/>`).join('')}${[[70,60],[330,60],[140,95],[260,95]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="12" fill="#16306e" stroke="#c9d4ef" stroke-width="3"/>`).join('')}<circle cx="200" cy="60" r="22" fill="#e0115f"/><path d="M188 60 a12 12 0 0 1 24 0" fill="none" stroke="#fff" stroke-width="3"/>`,
+data:`<rect width="400" height="120" fill="#0b1f4b"/>${[['#8a6d3b',40],['#b0b7c9',150],['#e0b84a',260]].map(([c,x],i)=>`<rect x="${x}" y="${30+i*0}" width="90" height="60" rx="8" fill="#16306e" stroke="${c}" stroke-width="3"/><rect x="${x+15}" y="${78-i*12}" width="14" height="${i*12+6}" fill="${c}"/><rect x="${x+38}" y="${70-i*10}" width="14" height="${i*10+14}" fill="${c}"/><rect x="${x+61}" y="${60-i*8}" width="14" height="${i*8+24}" fill="${c}"/>`).join('')}<path d="M130 60 h20 M240 60 h20" stroke="#e0115f" stroke-width="3"/>`,
+ai:`<rect width="400" height="120" fill="#0b1f4b"/><rect x="60" y="28" width="150" height="36" rx="14" fill="#16306e"/><rect x="190" y="58" width="150" height="36" rx="14" fill="#e0115f"/><rect x="78" y="42" width="90" height="6" rx="3" fill="#c9d4ef"/><rect x="208" y="72" width="110" height="6" rx="3" fill="#fff"/><circle cx="40" cy="46" r="10" fill="#c9d4ef"/><circle cx="360" cy="76" r="10" fill="#fff"/>`,
+snd:`<rect width="400" height="120" fill="#0b1f4b"/>${Array.from({length:44},(_, i)=>{const h=8+Math.abs(Math.sin(i*0.55)*Math.cos(i*0.17))*80;return `<rect x="${14+i*8.6}" y="${60-h/2}" width="5" height="${h}" rx="2" fill="${i>18&&i<26?'#e0115f':'#c9d4ef'}"/>`}).join('')}`,
+cv:`<rect width="400" height="120" fill="#0b1f4b"/><rect x="40" y="18" width="320" height="84" rx="6" fill="#16306e"/>${[[80,40],[150,36],[230,44],[300,38]].map(([x,y])=>`<circle cx="${x}" cy="${y+10}" r="9" fill="#c9d4ef"/><rect x="${x-10}" y="${y+21}" width="20" height="30" rx="6" fill="#c9d4ef"/><rect x="${x-18}" y="${y-4}" width="36" height="62" fill="none" stroke="#e0115f" stroke-width="2.5"/>`).join('')}`
+};
+const projects=[
+['emb','Embedded','Vibration condition-monitoring node','Real-time machine-health monitoring on an STM32U585 running Zephyr RTOS. Heap-free, multithreaded C firmware extracts vibration features with CMSIS-DSP (FFT band energies, ISO 10816 velocity RMS, kurtosis), classifies machine state and reports to ThingsBoard over MQTT with remote configuration. Fault scenarios are verified by automated tests in CI.',['C','Zephyr','CMSIS-DSP','MQTT'],'https://github.com/tutul032/zephyr-condition-monitor'],
+['emb','Embedded','Thermal hotspot gateway','Embedded Linux gateway for thermal monitoring with an MLX90640 sensor. A custom Yocto layer produces a reproducible Raspberry Pi image with SBOM and CVE reporting; a C++17 service under systemd detects hotspots per region; an MQTT bridge keeps up to 24 hours of telemetry during network outages.',['Yocto','C++17','Raspberry Pi','Mosquitto'],'https://github.com/tutul032/yocto-thermal-gateway'],
+['iot','IoT','IoT retrofit kit for elevators and conveyors','Industrial R&D project (ZIM) with Grädler Fördertechnik GmbH at TH Wildau. I specified and built ESP32 sensor kits for temperature, vibration, cycle counts, distance and level, installed them in elevator systems, and connected them via MQTT and a Raspberry Pi gateway to a predictive-maintenance pipeline and dashboard.',['ESP32','MQTT','TIA Portal','Databricks'],''],
+['data','Data and AI','Energy-market lakehouse with forecasting','Production-grade medallion lakehouse for German electricity-market (SMARD) and weather data. Incremental ingestion with Auto Loader and Lakeflow, separate dev, staging and production environments in Unity Catalog, infrastructure as code with Terraform on Azure, and CI/CD with Asset Bundles. Day-ahead load forecast: 2.37 % MAPE.',['Databricks','PySpark','Terraform','Azure'],'https://github.com/tutul032/energy-lakehouse-de'],
+['ai','Data and AI','Bilingual GenAI copilot for EU regulation','Retrieval-augmented assistant that answers questions on GDPR, the AI Act and DORA in German and English, citing the exact articles across 12 legal texts (recall@10 = 0.91). A LangGraph agent routes between document search and Text-to-SQL; automated evaluation gates guard every release. On Azure: p95 latency 6.1 s, under €0.01 per query.',['LangGraph','Azure OpenAI','AI Search','MLflow'],'https://github.com/tutul032/eu-compliance-copilot'],
+['iot','IoT','Robot condition monitoring and AI assistant','Condition-monitoring application for the Pepper robot at BHT Berlin. Motor, battery, vibration and audio telemetry streams to Databricks for predictive-maintenance analysis with 7-, 15- and 30-day lag features; a Genie agent answers questions in natural language, and a RAG assistant supports students.',['Python','Databricks','Genie','Kotlin'],''],
+['snd','Research','Real-time sound perception for robots','Doctoral research: detection, classification and ordering of near-simultaneous sound events from a single microphone at millisecond resolution, deployed live on the Pepper robot in noisy classrooms with 196 participants. Signal-processing methods are benchmarked against Random Forest and CRNN models.',['DSP','Random Forest','CRNN','Pepper'],'#publications'],
+['cv','Research','People counting for Deutsche Bahn','Real-time passenger counting for Deutsche Bahn at Dortmund main station, developed at ViSenSys GmbH. A custom tiny-YOLO model on Raspberry Pi with Google Coral acceleration delivered occupancy data for decisions on train length, crowding and platform safety.',['YOLO','OpenCV','Google Coral'],''],
+['ai','Research','RoboKindle (open source)','Open-source platform from my doctoral research for robot-supported learning: real-time audio detection, speech recognition and LLM integration for humanoid robots, with Windows and Android clients. Founder and lead developer.',['Python','LLM','Android'],'https://www.robokindle.com/']
+];
+const kinds=['All','Embedded','IoT','Data and AI','Research'];
+let cur='All';
+const drawP=()=>{$('pgrid').innerHTML=projects.filter(p=>cur==='All'||p[1]===cur).map(([a,k,t,d,c,u])=>`<article class="card"><svg viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[a]}</svg><div class="body"><span class="kind">${esc(k)}</span><h3>${esc(t)}</h3><p>${esc(d)}</p><div class="chips">${c.map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="go">${u?`<a href="${esc(u)}">${u.startsWith('#')?'Read the papers':u.includes('github')?'View code on GitHub':'Visit website'} \u2192</a>`:'<span class="mute">Industry project · source confidential</span>'}</div></div></article>`).join('');
+$('filters').innerHTML=kinds.map(k=>`<button type="button" aria-pressed="${k===cur}" data-k="${esc(k)}">${esc(k)}</button>`).join('');};
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;drawP();});
+drawP();
+
+const pubs=[
+['Journal articles',[
+[2026,'Technology acceptance in university robot-supported quiz-based learning: verbal-only versus multimodal feedback with sound input','Tutul, R., Buchem, I., Jakob, A., & Pinkwart, N. · IEEE Access, 14, 956–965','https://doi.org/10.1109/access.2025.3648556','https://drive.google.com/file/d/1yCQoHNd5N5X_oTAv09becW9BKxz0sjpT/view?usp=sharing',''],
+[2025,'A dynamic template adaptation approach for noise-robust sound classification and distance determination in single-channel audio','Tutul, R., Jakob, A., & Buchem, I. · International Journal of Science, Technology, Engineering & Mathematics, 5(1), 22–41','https://doi.org/10.53378/ijstem.353154','',''],
+[2025,'Design and evaluation of a sound-driven robot quiz system with fair first-responder detection and gamified multimodal feedback','Tutul, R., & Pinkwart, N. · Robotics, 14(9), 123','https://doi.org/10.3390/robotics14090123','https://drive.google.com/file/d/1tgaNJDCmMu7auxt1mP5z-JVHd5NukNcX/view?usp=drive_link',''],
+[2025,'Evaluating intrinsic motivation in robot-supported quiz-based learning: a comparative study of verbal-only and multimodal feedback with sound input','Tutul, R., Buchem, I., Jakob, A., & Pinkwart, N. · Acta Informatica Pragensia, 15(1), 109–125','https://doi.org/10.18267/j.aip.292','https://drive.google.com/file/d/1IUyShKB8TtUxo50jvtPZ_qBWPv1y7D5P/view?usp=sharing',''],
+[2026,'Evaluating motivation and engagement in gamified human-robot interaction using sound-based input and multimodal feedback','Tutul, R., Buchem, I., & Jakob, A. · SN Computer Science','','','Revised and resubmitted']]],
+['Conference papers',[
+[2025,'Millisecond-level sound order classification via amplitude-filtered random forest for human-robot interaction','Tutul, R., Buchem, I., Jakob, A., & Pinkwart, N. · IEEE ACDSA 2025, pp. 1–6','https://doi.org/10.1109/acdsa65407.2025.11166423','',''],
+[2025,'Deep learning for real-time sound order recognition in human-robot interaction','Tutul, R., Khan, U., Jakob, A., & Buchem, I. · MIDI 2025, Lecture Notes in Networks and Systems, Springer','','','Accepted'],
+[2025,'Enhancing student engagement and learning outcomes through multimodal robotic interactions: a study of non-verbal sound recognition and touch-based responses','Tutul, R., Buchem, I., & Jakob, A. · CSEDU 2025, SCITEPRESS, pp. 131–138','https://doi.org/10.5220/0013353800003932','','Best Student Paper'],
+[2024,'Enhancing learner motivation, engagement, and enjoyment through sound-recognizing humanoid robots in quiz-based educational games','Tutul, R., Buchem, I., Jakob, A., & Pinkwart, N. · Lecture Notes in Networks and Systems, Springer, pp. 123–132','https://doi.org/10.1007/978-3-031-66594-3_13','',''],
+[2024,'Same task, different robot: comparing perceptions of humanoid robots Nao and Pepper as facilitators of empathy mapping','Buchem, I., Tutul, R., & Bäcker, N. · Lecture Notes in Networks and Systems, Springer, pp. 133–143','https://doi.org/10.1007/978-3-031-66594-3_14','',''],
+[2023,'Non-verbal sound detection by humanoid educational robots in game-based learning: multiple-talker tracking in a buzzer quiz game with the Pepper robot','Buchem, I., Tutul, R., Jakob, A., & Pinkwart, N. · MIDI 2023, Lecture Notes in Networks and Systems, Springer, pp. 185–196','https://doi.org/10.1007/978-3-031-38454-7_16','','Best Paper'],
+[2023,'Sound recognition with a humanoid robot for a quiz game in an educational environment','Tutul, R., Jakob, A., Buchem, I., & Pinkwart, N. · Fortschritte der Akustik – DAGA 2023, pp. 938–941','','','']]],
+['Conference proceedings, workshops and posters',[
+[2025,'Sound-driven turn-taking in robot-assisted quizzes: how non-verbal buzzing boosts and challenges motivation','Tutul, R., & Buchem, I. · EduRobotX 2025, 3rd EATEL International Workshop','','',''],
+[2024,'Towards a gamified human-robot interaction framework for enhanced learning','Tutul, R., Buchem, I., & Jakob, A. · ICERI 2024 Proceedings, IATED, pp. 5412–5421','https://doi.org/10.21125/iceri.2024.1322','https://drive.google.com/file/d/1FD-m3mUYCQ-Cxhtx5v4WGq1f75BylsEW/view?usp=sharing',''],
+[2022,'Designing and programming game-based learning with humanoid robots','Buchem, I., Mc Elroy, A., & Tutul, R. · ICERI 2022 Proceedings, IATED, pp. 1537–1545','https://doi.org/10.21125/iceri.2022.0403','',''],
+[2022,'Non-verbal human-robot communication in education','Tutul, R., Jakob, A., & Buchem, I. · Research and Transfer Day 2022, Berliner Hochschule für Technik','','','']]]
+];
+const drawPubs=()=>{const q=$('q').value.trim().toLowerCase();$('pubs').innerHTML=pubs.map(([g,l])=>{const r=l.filter(p=>!q||p.join(' ').toLowerCase().includes(q));return r.length?`<h3>${esc(g)} (${r.length})</h3>`+r.map(([y,t,v,d,pdf,b])=>`<div class="pub"><div class="yr">${y}</div><div><div class="t">${esc(t)}${b?`<span class="badge">${esc(b)}</span>`:''}</div><div class="v">${esc(v)}</div>${d||pdf?`<div class="lk">${d?`<a href="${esc(d)}">DOI</a>`:''}${pdf?`<a href="${esc(pdf)}">PDF</a>`:''}</div>`:''}</div></div>`).join(''):''}).join('')||'<p class="mute">No publication matches your search.</p>';};
+$('q').addEventListener('input',drawPubs);
+drawPubs();
+}
+</script>
+</body>
+</html>
